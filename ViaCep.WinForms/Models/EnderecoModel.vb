@@ -5,4 +5,5 @@
     Public Property Localidade As String
     Public Property Uf As String
     Public Property Ibge As String
+    Public Property Erro As Boolean
 End Class

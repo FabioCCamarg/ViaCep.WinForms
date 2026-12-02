@@ -1,10 +1,14 @@
 ﻿Imports System.Net.Http
 Imports System.Text.Json
-Imports ViaCep.WinForms.EnderecoModel
+Imports ViaCep.WinForms.Models
 
 Public Class ViaCepService
-    Public Async Function ConsultarCep(cep As String) As Task(Of EnderecoModel)
-        Dim _httpClient As New HttpClient()
+    Implements IViaCepService
+
+    Private ReadOnly _httpClient As New HttpClient()
+    Public Async Function ConsultarCep(cep As String) As Task(Of EnderecoModel) _
+        Implements IViaCepService.ConsultarCep
+
         Dim url As String = $"https://viacep.com.br/ws/{cep}/json/"
         Dim response = Await _httpClient.GetAsync(url)
 

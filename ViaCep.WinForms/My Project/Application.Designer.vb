@@ -8,6 +8,8 @@
 ' </auto-generated>
 '------------------------------------------------------------------------------
 
+Imports Microsoft.Extensions.DependencyInjection
+
 Namespace My
 
     'NOTE: This file is auto-generated; do not modify it directly. To make changes,
@@ -15,6 +17,7 @@ Namespace My
     ' (go to Project Properties or double-click the My Project node in
     ' Solution Explorer), and make changes on the Application tab.
     '
+
     Partial Friend Class MyApplication
 
         <Global.System.Diagnostics.DebuggerStepThroughAttribute()>
@@ -23,12 +26,21 @@ Namespace My
             Me.IsSingleInstance = False
             Me.EnableVisualStyles = True
             Me.SaveMySettingsOnExit = True
-            Me.ShutDownStyle = Global.Microsoft.VisualBasic.ApplicationServices.ShutdownMode.AfterMainFormCloses
+            Me.ShutdownStyle = Global.Microsoft.VisualBasic.ApplicationServices.ShutdownMode.AfterMainFormCloses
         End Sub
 
         <Global.System.Diagnostics.DebuggerStepThroughAttribute()>
         Protected Overrides Sub OnCreateMainForm()
-            Me.MainForm = Form1
+
+            Dim services As New Microsoft.Extensions.DependencyInjection.ServiceCollection()
+
+            services.AddTransient(Of Form1)()
+            services.AddSingleton(Of IViaCepService, ViaCepService)()
+
+            Dim serviceProvider = services.BuildServiceProvider()
+
+            Me.MainForm = serviceProvider.GetRequiredService(Of Form1)()
+
         End Sub
     End Class
 End Namespace
