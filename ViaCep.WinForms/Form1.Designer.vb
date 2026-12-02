@@ -37,7 +37,7 @@ Partial Class Form1
         ' 
         ' btnConsultar
         ' 
-        btnConsultar.Location = New Point(311, 35)
+        btnConsultar.Location = New Point(453, 33)
         btnConsultar.Name = "btnConsultar"
         btnConsultar.Size = New Size(94, 29)
         btnConsultar.TabIndex = 0
@@ -49,15 +49,15 @@ Partial Class Form1
         lblCep.AutoSize = True
         lblCep.Location = New Point(29, 42)
         lblCep.Name = "lblCep"
-        lblCep.Size = New Size(53, 20)
+        lblCep.Size = New Size(34, 20)
         lblCep.TabIndex = 1
-        lblCep.Text = "Label1"
+        lblCep.Text = "CEP"
         ' 
         ' txtCep
         ' 
-        txtCep.Location = New Point(110, 39)
+        txtCep.Location = New Point(135, 39)
         txtCep.Name = "txtCep"
-        txtCep.Size = New Size(125, 27)
+        txtCep.Size = New Size(199, 27)
         txtCep.TabIndex = 2
         ' 
         ' lblLogradouro
@@ -65,15 +65,16 @@ Partial Class Form1
         lblLogradouro.AutoSize = True
         lblLogradouro.Location = New Point(29, 105)
         lblLogradouro.Name = "lblLogradouro"
-        lblLogradouro.Size = New Size(53, 20)
+        lblLogradouro.Size = New Size(90, 20)
         lblLogradouro.TabIndex = 3
-        lblLogradouro.Text = "Label1"
+        lblLogradouro.Text = "Logradouro:"
         ' 
         ' txtLogradouro
         ' 
-        txtLogradouro.Location = New Point(110, 102)
+        txtLogradouro.Location = New Point(125, 102)
         txtLogradouro.Name = "txtLogradouro"
-        txtLogradouro.Size = New Size(125, 27)
+        txtLogradouro.ReadOnly = True
+        txtLogradouro.Size = New Size(422, 27)
         txtLogradouro.TabIndex = 4
         ' 
         ' lblBairro
@@ -81,15 +82,16 @@ Partial Class Form1
         lblBairro.AutoSize = True
         lblBairro.Location = New Point(29, 171)
         lblBairro.Name = "lblBairro"
-        lblBairro.Size = New Size(53, 20)
+        lblBairro.Size = New Size(52, 20)
         lblBairro.TabIndex = 5
-        lblBairro.Text = "Label1"
+        lblBairro.Text = "Bairro:"
         ' 
         ' txtBairro
         ' 
-        txtBairro.Location = New Point(115, 168)
+        txtBairro.Location = New Point(125, 164)
         txtBairro.Name = "txtBairro"
-        txtBairro.Size = New Size(125, 27)
+        txtBairro.ReadOnly = True
+        txtBairro.Size = New Size(422, 27)
         txtBairro.TabIndex = 6
         ' 
         ' lblCidade
@@ -97,22 +99,24 @@ Partial Class Form1
         lblCidade.AutoSize = True
         lblCidade.Location = New Point(29, 230)
         lblCidade.Name = "lblCidade"
-        lblCidade.Size = New Size(53, 20)
+        lblCidade.Size = New Size(59, 20)
         lblCidade.TabIndex = 7
-        lblCidade.Text = "Label2"
+        lblCidade.Text = "Cidade:"
         ' 
         ' txtUf
         ' 
-        txtUf.Location = New Point(110, 292)
+        txtUf.Location = New Point(125, 285)
         txtUf.Name = "txtUf"
-        txtUf.Size = New Size(125, 27)
+        txtUf.ReadOnly = True
+        txtUf.Size = New Size(422, 27)
         txtUf.TabIndex = 8
         ' 
         ' txtCidade
         ' 
-        txtCidade.Location = New Point(110, 230)
+        txtCidade.Location = New Point(125, 223)
         txtCidade.Name = "txtCidade"
-        txtCidade.Size = New Size(125, 27)
+        txtCidade.ReadOnly = True
+        txtCidade.Size = New Size(422, 27)
         txtCidade.TabIndex = 9
         ' 
         ' lblUf
@@ -120,9 +124,9 @@ Partial Class Form1
         lblUf.AutoSize = True
         lblUf.Location = New Point(29, 292)
         lblUf.Name = "lblUf"
-        lblUf.Size = New Size(53, 20)
+        lblUf.Size = New Size(29, 20)
         lblUf.TabIndex = 10
-        lblUf.Text = "Label3"
+        lblUf.Text = "UF:"
         ' 
         ' Form1
         ' 

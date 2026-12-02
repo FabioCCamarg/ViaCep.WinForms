@@ -14,6 +14,7 @@
         End If
 
         Try
+            btnConsultar.Enabled = False
             Dim endereco As EnderecoModel = Await _viaCepService.ConsultarCep(txtCep.Text.Trim())
 
             txtLogradouro.Text = endereco.Logradouro
@@ -25,6 +26,7 @@
 
             MessageBox.Show($"Erro ao consultar CEP: {ex.Message}")
         Finally
+            btnConsultar.Enabled = True
         End Try
     End Sub
 End Class
